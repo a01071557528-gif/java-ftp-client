@@ -48,3 +48,15 @@ replay_pid*
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/java,visualstudiocod
+
+### Project ###
+# 컴파일 결과
+out/
+bin/
+# 테스트 서버가 만드는 폴더
+ftp_root/
+# Eclipse 설정
+.metadata/
+.classpath
+.project
+.settings/
